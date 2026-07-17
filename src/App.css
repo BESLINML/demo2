@@ -392,7 +392,7 @@ header{
     align-items:start;
 }
 
-/* Form */
+
 .login form{
     width: 90%;
     background:rgba(255,255,255,.15);
@@ -417,7 +417,7 @@ header{
     font-size: 23px;
 }
 
-/* Inputs */
+
 .login input,
 .login select{
     width:100%;
@@ -476,7 +476,7 @@ header{
     text-align: center;
 }
 
-/* Submit Button */
+
 .login button{
     grid-column:span 2;
     width:220px;
