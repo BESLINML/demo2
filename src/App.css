@@ -53,24 +53,6 @@ header{
     }
 }
 
-@media(max-width:768px){
-    .header{
-        padding:15px 20px;
-    }
-
-    .header h3{
-        font-size:20px;
-    }
-
-    .header h3 i{
-        font-size:24px;
-    }
-}
-
-
-
-
-
 .hero-banner {
   background-size: cover;
   background-position: center;
@@ -249,7 +231,6 @@ header{
     padding-bottom:80px;
 }
 
-/* Hero Section */
 
 .filter-bg{
     height:70vh;
@@ -308,7 +289,6 @@ header{
     transform: translateY(-8px);
 }
 
-/* Content */
 
 .filter-content{
 
@@ -331,7 +311,6 @@ header{
     color:#222;
 }
 
-/* Skills */
 
 .filter-content h5{
 
@@ -404,36 +383,6 @@ header{
 
 }
 
-/* Responsive */
-
-@media(max-width:768px){
-
-.filter-bg{
-height:55vh;
-}
-
-.filter-bg h1{
-font-size:38px;
-}
-
-.filter-bgcont{
-flex-direction:column;
-}
-
-.filter-content{
-width:95%;
-padding:25px;
-}
-
-.filter-last{
-flex-direction:column;
-gap:20px;
-text-align:center;
-}
-
-}
-
-/* Main Container */
 .login{
     width:80%;
     margin:60px auto;
@@ -459,7 +408,7 @@ text-align:center;
     align-items:center;
 }
 
-/* Labels */
+
 .login label{
     font-size:16px;
     font-weight:600;
@@ -488,7 +437,7 @@ text-align:center;
     box-shadow:0 0 0 3px rgba(255,255,255,.35);
 }
 
-/* Course Card */
+
 .login-course{
     margin-top: 150px;
     margin-left: 0px;
@@ -598,9 +547,8 @@ text-align:center;
     }
 }
 
-/* ===============================
-   Laptop (1024px - 1366px)
-================================= */
+/*  Laptop (1024px - 1366px) */
+
 @media (max-width:1366px){
 
   .hero-content h1{
@@ -620,9 +568,8 @@ text-align:center;
 
 }
 
-/* ===============================
-   Tablet (768px - 1023px)
-================================= */
+/* Tablet (768px - 1023px) */
+
 @media (max-width:1023px){
 
   .header{
@@ -698,9 +645,6 @@ text-align:center;
 
 }
 
-/* ===============================
-   Mobile (Below 768px)
-================================= */
 @media (max-width:767px){
 
   .header{
